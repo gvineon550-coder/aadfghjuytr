@@ -1150,3 +1150,16 @@ https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtL
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4R8vrk8W/image-27.png" group-title="🔴 Кинозалы 🔴", IPTVPLAY Великая Отечественная HD
 https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3918.m3u8
+
+https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Смотрим 100% Горького" tvg-logo="https://cdn.smotrim.ru/photobank/prod/medium/156/126/57.jpg" group-title="👁️ Смотрим", Смотрим 100% Горького
+https://stream.smotrim.ru/hls3/fasttv07/playlist_3.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Смотрим 100% Сериал" tvg-logo="https://cdn.smotrim.ru/photobank/prod/medium/157/380/60.jpg" group-title="👁️ Смотрим", Смотрим 100% Сериал
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Смотрим 100% К одному" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/156/264/01.jpg" group-title="👁️ Смотрим", Смотрим 100% К одному
+https://stream.smotrim.ru/hls3/fasttv08/playlist_1.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Смотрим 100% Ток-шоу" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/156/431/83.jpg" group-title="👁️ Смотрим", Смотрим 100% Ток-шоу
+https://stream.smotrim.ru/hls3/fasttv09/playlist_1.m3u8
